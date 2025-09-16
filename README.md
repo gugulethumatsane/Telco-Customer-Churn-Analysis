@@ -1,4 +1,4 @@
-#Driver’s License Validator
+Driver’s License Validator
 
 A simple Java Swing application that validates driver’s license details.
 The program checks if:
