@@ -1,32 +1,67 @@
-Driver’s License Validator
+# Telco Customer Churn Analysis
 
-A simple Java Swing application that validates driver’s license details.
-The program checks if:
+## 1. Business Scenario
+As a Junior Data Analyst for a telecommunications company experiencing an increase in subscription cancellations, my objective is to analyze customer data to understand why customers are leaving and how to retain them. The goal of this project is to identify patterns associated with cancellations and recommend data-driven strategies to improve customer retention.
 
-The license holder meets the minimum age requirement for the license code.
+## 2. Main Business Question
+> **Why are customers leaving the business, which customers are most likely to churn, and what retention strategies should the company prioritise?**
 
-The license is still valid (issued within the last 5 years).
+*Why this matters:* Acquiring new customers is significantly more costly than retaining existing ones, and high churn directly impacts recurring revenue.
 
-The entered details (ID, license number, dates, and results) are saved into a local file (licenses.txt).
+## 3. Dataset
+* **Source:** [IBM Telco Customer Churn Dataset](https://kaggle.com)
+* **Contents:** Customer demographics, subscribed services, contract types, account charges, and churn status.
 
-🚀 Features
+## 4. Key Questions & Analytical Scope
 
-GUI form built with Java Swing
+| Business Question | Focus Area |
+| :--- | :--- |
+| What percentage of customers leave? | Churn Rate |
+| Which contracts have the highest churn? | Contract Analysis |
+| Are expensive subscriptions associated with churn? | Monthly Charges |
+| How long do customers stay? | Customer Tenure |
+| Which services are associated with retention? | Service Analysis |
+| Which customer groups have higher churn? | Customer Segmentation |
+| What factors are associated with cancellations? | Churn Drivers |
 
-Validates license eligibility based on age and license code
+## 5. Tools & Technologies
+* **Python & Pandas:** Data cleaning, manipulation, and exploratory data analysis (EDA).
+* **SQL:** Querying and investigating customer behavior patterns.
+* **Matplotlib & Seaborn:** Static data visualization and statistical plotting.
+* **Power BI:** Interactive executive dashboard for stakeholder reporting.
+* **Scikit-learn:** Predictive modeling for churn risk estimation.
 
-Checks if the license is expired or valid
+## 6. Analysis Roadmap
 
-Saves all submitted data into a text file for record-keeping
+### A. Customer Retention Metrics
+* Calculate total customers, total customers lost, and total customers retained.
+* Determine the overall churn rate.
+* Compute the average customer tenure.
 
-Displays validation results inside the app
+### B. Contract Analysis
+* Compare churn frequency between month-to-month contracts and long-term (one-year/two-year) contracts.
 
-🛠️ Technologies Used
+### C. Revenue Analysis
+* Calculate the average monthly charges of churned customers vs. retained customers.
+* Quantify the total recurring revenue lost due to churn.
+* Identify customer segments with higher monthly charges and evaluate whether pricing patterns drive cancellations.
 
-Java 17+
+### D. Customer Behavior
+* Analyze the relationship between customer tenure and cancellation timelines.
+* Investigate churn rates across different internet service types (DSL, Fiber optic, None).
+* Evaluate the impact of payment methods (e.g., electronic check vs. automatic payments) on churn.
+* Assess how add-on services (e.g., tech support, online security) influence customer retention.
 
-Swing (for front-end GUI)
+### E. Predictive Analysis
+* Build and evaluate machine learning classification models to estimate individual customer churn risk using:
+  * Logistic Regression
+  * Decision Tree
+  * Random Forest
 
-Java Time API (LocalDate, Period)
+---
 
-FileWriter (for saving records)
+## 📁 Project Structure 
+
+
+## 🚀 Key Findings & Recommendations 
+
